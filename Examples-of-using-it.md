@@ -18,7 +18,7 @@ NationalIdentity identity = new NationalIdentity("EE", "31111111111"); // identi
 SmartIdSignatureToken smartIdSignatureToken = new SmartIdSignatureToken(client, identity);
 ```
 
-Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to create for example a BDOC container:
+Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to create and sign a BDOC container:
 
 ```java
 Create a container with a text file to be signed

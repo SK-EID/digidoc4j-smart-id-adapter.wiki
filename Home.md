@@ -13,8 +13,10 @@ client.setHostUrl("https://sid.demo.sk.ee/smart-id-rp/v1/");
 
 Then we create a `SmartIdSignatureToken` instance:
 
+```java
 NationalIdentity identity = new NationalIdentity("EE", "31111111111"); // identity of the signer
 SmartIdSignatureToken smartIdSignatureToken = new SmartIdSignatureToken(client, identity);
+```
 
 Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to create for example a BDOC container:
 
@@ -50,5 +52,4 @@ Signature signature = dataToSign.finalize(signatureValue);
 // Add signature to the container
 container.addSignature(signature);
 ```
-
 

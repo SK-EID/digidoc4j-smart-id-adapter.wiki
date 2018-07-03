@@ -52,3 +52,11 @@ Signature signature = dataToSign.finalize(signatureValue);
 // Add signature to the container
 container.addSignature(signature);
 ```
+
+For testing in demo environment TEST TSL must be used:
+
+``` Test TSL
+
+https://github.com/open-eid/digidoc4j/wiki/Using-test-TSL-lists
+
+```

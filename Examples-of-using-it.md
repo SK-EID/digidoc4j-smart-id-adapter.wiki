@@ -40,6 +40,10 @@ DataToSign dataToSign = SignatureBuilder.
 // Data to sign contains the digest that should be signed
 byte[] digestToSign = dataToSign.getDigestToSign();
 
+// Data to sign contains the digest that should be signed starting digidoc4j version 2.x
+MessageDigest digest = MessageDigest.getInstance("SHA-256");
+byte[] digestToSign = digest.digest(dataToSign.getDataToSign());
+
 // Calculate the Smart-ID verification code to display on the web page or e-service
 String verificationCode = VerificationCodeCalculator.calculate(digestToSign);
 

@@ -21,7 +21,6 @@ SmartIdSignatureToken smartIdSignatureToken = new SmartIdSignatureToken(client, 
 Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to create and sign a BDOC container:
 
 ```java
-Create a container with a text file to be signed
 
 // For Smart-ID Basic (ADVANCED) signatures add issuer to trusted list, see also https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters#smart-id-basic-advanced-level-accounts
 

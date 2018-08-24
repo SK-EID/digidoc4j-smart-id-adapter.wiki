@@ -22,6 +22,14 @@ Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to crea
 
 ```java
 Create a container with a text file to be signed
+
+// For Smart-ID Basic (ADVANCED) signatures add issuer to trusted list, see also https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters#smart-id-basic-advanced-level-accounts
+
+Configuration configuration = Configuration.of(Configuration.Mode.PROD);
+configuration.getTSL().addTSLCertificate(Helper.loadCertificate("path/TEST_of_EID-SK_2016.der.crt"));
+// To get SK root certificates please refer to https://sk.ee/en/repository/certs/
+
+//Create a container with a text file to be signed
 Container container = ContainerBuilder.
     aContainer().
     withDataFile("testFiles/legal_contract_1.txt", "text/plain").

@@ -31,6 +31,7 @@ configuration.getTSL().addTSLCertificate(Helper.loadCertificate("path/TEST_of_EI
 //Create a container with a text file to be signed
 Container container = ContainerBuilder.
     aContainer().
+    withConfiguration(configuration).
     withDataFile("testFiles/legal_contract_1.txt", "text/plain").
     build();
 

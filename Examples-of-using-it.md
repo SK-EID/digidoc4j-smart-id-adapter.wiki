@@ -24,7 +24,11 @@ Now we can use the `SmartIdSignatureToken` instance along with DigiDoc4J to crea
 
 // For Smart-ID Basic (ADVANCED) signatures add issuer to trusted list, see also https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters#smart-id-basic-advanced-level-accounts
 
+// PROD vs TEST
 Configuration configuration = Configuration.of(Configuration.Mode.PROD);
+
+Configuration configuration = Configuration.of(Configuration.Mode.TEST);
+
 configuration.getTSL().addTSLCertificate(Helper.loadCertificate("path/TEST_of_EID-SK_2016.der.crt"));
 // To get SK root certificates please refer to https://sk.ee/en/repository/certs/
 
